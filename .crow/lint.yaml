@@ -6,6 +6,6 @@ when:
 
 steps:
   - name: Spotless
-    image: "docker.io/gradle:9.9.2-jdk21"
+    image: "docker.io/gradle:9.9.3-jdk21"
     commands:
       - gradle spotlessCheck
